@@ -1,0 +1,37 @@
+PROJECT ATLAS DATA QUALITY AUDIT
+==================================================
+[PASS] Regions record count | Found 10; expected 10
+[PASS] Channels record count | Found 4; expected 4
+[PASS] Products record count | Found 200; expected 200
+[PASS] Customers record count | Found 5,000; expected 5,000
+[PASS] Dates record count | Found 1,065; expected 1,065
+[PASS] Sales record count | Found 60,000; expected 60,000
+[PASS] Regions missing values | Missing cells: 0
+[PASS] Channels missing values | Missing cells: 0
+[PASS] Products missing values | Missing cells: 0
+[PASS] Customers missing values | Missing cells: 0
+[PASS] Dates missing values | Missing cells: 0
+[PASS] Sales missing values | Missing cells: 0
+[PASS] Regions primary key uniqueness | Duplicate keys: 0
+[PASS] Channels primary key uniqueness | Duplicate keys: 0
+[PASS] Products primary key uniqueness | Duplicate keys: 0
+[PASS] Customers primary key uniqueness | Duplicate keys: 0
+[PASS] Dates primary key uniqueness | Duplicate keys: 0
+[PASS] Sales primary key uniqueness | Duplicate keys: 0
+[PASS] Sales ProductID relationship | Invalid references: 0
+[PASS] Sales CustomerID relationship | Invalid references: 0
+[PASS] Sales RegionID relationship | Invalid references: 0
+[PASS] Sales ChannelID relationship | Invalid references: 0
+[PASS] Sales Date relationship | Invalid references: 0
+[PASS] Gross sales calculations | Errors: 0
+[PASS] Discount calculations | Errors: 0
+[PASS] Total cost calculations | Errors: 0
+[PASS] Net sales and profit calculations | Errors: 0
+[PASS] Positive quantities | Invalid quantities: 0
+[PASS] Valid discount percentages | Invalid discounts: 0
+[PASS] Positive prices and costs | Invalid values: 0
+[PASS] Calendar date validity | Invalid dates: 0
+
+Total tests: 31
+Passed: 31
+Failed: 0
